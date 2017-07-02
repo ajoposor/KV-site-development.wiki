@@ -25,11 +25,12 @@ Last working settings (using Godaddy smtp localhost 25), option 1: Postman worki
 
 
 
-option 2 in postman, using gmail api, 
-Account / transport  / type Gmail API
-Authentication, get client ID and Client secret from google api de kapital value
+option 2, using gmail api.
 
-Message, email address, info@kapitalvalue.com, name kapitalvalue Contact Form, Reply-To info@kapitalvalue.com
+On postman, using gmail api, 
+   * Account / transport  / type Gmail API, Authentication, get client ID and Client secret from google api de kapital value
+
+   * Message, email address: info@kapitalvalue.com, name: kapitalvalue Contact Form, Reply-To: info@kapitalvalue.com
 
 
 On Contact Form 7: 
