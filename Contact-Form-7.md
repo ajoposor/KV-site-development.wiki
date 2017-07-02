@@ -33,7 +33,7 @@ from [customer-name] <info@kapitalvalue.com>
 5. find out if gmail api credentials work. Yes they work.
 
 Last working settings (using Godaddy smtp localhost 25):
-![](KV-site-development/contact form 7/Postmant on Godaddy 1 - Account.png)
+![](../../contact form 7/Postmant on Godaddy 1 - Account.png)
 
  
 
