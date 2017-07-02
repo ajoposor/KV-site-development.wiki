@@ -30,10 +30,10 @@ Try 3:  DIDN'T WORK
 to: info@kapitalvalue.com
 from [customer-name] <info@kapitalvalue.com>
 
-5. find out if gmail api credentials work.
+5. find out if gmail api credentials work. Yes they work.
 
 Last working settings (using Godaddy smtp localhost 25):
-
+![](../../Contact Form 7/Contact Form 7 1 Mail.png)
 
  
 
