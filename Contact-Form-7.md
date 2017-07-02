@@ -34,7 +34,7 @@ from [customer-name] <info@kapitalvalue.com>
 
 Last working settings (using Godaddy smtp localhost 25):
 
-[[https://github.com/ajoposor/KV-site-development/blob/master/img/Postmant on Godaddy 1 - Account.png|alt=Postman 1 - Account]]
+[[https://github.com/ajoposor/KV-site-development/tree/master/img/Postmant on Godaddy 1 - Account.png|alt=Postman 1 - Account]]
 
 option 1: Postman working settings using dodaddy mail server localhost on port 25 no username or password
  
