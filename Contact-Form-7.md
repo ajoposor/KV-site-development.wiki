@@ -34,22 +34,17 @@ from [customer-name] <info@kapitalvalue.com>
 
 Last working settings (using Godaddy smtp localhost 25):
 
-[[https://rawgit.com/ajoposor/KV-site-development/master/img/Postmant%20on%20Godaddy%20%201%20-%20Account.png|alt=Postman 1 - Account]]
 
 option 1: Postman working settings using dodaddy mail server localhost on port 25 no username or password
- 
 
- 
+[[https://rawgit.com/ajoposor/KV-site-development/master/img/Postmant%20on%20Godaddy%20%201%20-%20Account.png|alt=Postman 1 - Account]]
 
+[[https://rawgit.com/ajoposor/KV-site-development/master/img/Postmant%20on%20Godaddy%20%202%20-%20Message.png|alt=Postman 2 - Message]]
 
+[[https://rawgit.com/ajoposor/KV-site-development/master/img/Postmant%20on%20Godaddy%20%203%20-%20Logging.png|alt=Postman 3 - Logging]]
 
+[[https://rawgit.com/ajoposor/KV-site-development/master/img/Postmant%20on%20Godaddy%20%204%20-%20Advanced.png|alt=Postman 4 - Advanced]]
 
-
-
-
- 
-
- 
 
 
 option 2 in postman, using gmail api, 
@@ -57,5 +52,11 @@ Account / transport  / type Gmail API
 Authentication, get client ID and Client secret from google api de kapital value
 
 Message, email addres, info@kapitalvalue.com, name kapitalvalue Contact Form, Reply-To info@kapitalvalue.com
+
+
+On Contact Form 7: 
+
+[[https://rawgit.com/ajoposor/KV-site-development/master/img/Contact Form 7 1 Mail.png|alt=Postman 4 - Advanced]]
+
 
 
